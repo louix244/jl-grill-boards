@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>JL Grill Boards</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo-area">
+    <div class="logo">JL</div>
+    <div class="nome">Grill Boards</div>
+  </div>
+
+  <nav>
+    <a onclick="trocarAba('home')">Início</a>
+    <a onclick="trocarAba('tabuas')">Tábuas</a>
+  </nav>
+
+  <div class="carrinho" onclick="abrirCarrinho()">
+    Carrinho (<span id="qtd">0</span>)
+  </div>
+</header>
+
+<section id="home" class="aba ativa">
+  <div class="hero">
+    <h1>Tábuas de carne profissionais</h1>
+    <p>Resistência e presença no churrasco</p>
+    <button onclick="trocarAba('tabuas')">Ver tábuas</button>
+  </div>
+</section>
+
+<section id="tabuas" class="aba">
+
+  <div class="filtro">
+    <button onclick="filtrar('todas')">Todas</button>
+    <button onclick="filtrar('pequena')">Pequenas</button>
+    <button onclick="filtrar('media')">Médias</button>
+    <button onclick="filtrar('grande')">Grandes</button>
+    <button onclick="filtrar('especial')">Especiais</button>
+  </div>
+
+  <div id="produtos"></div>
+
+</section>
+
+<div class="carrinho-box" id="carrinhoBox">
+  <h2>Carrinho</h2>
+  <ul id="lista"></ul>
+  <p>Total: R$ <span id="total">0</span></p>
+  <button onclick="finalizar()">Finalizar</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html><span class="seta-voltar" onclick="abrirCarrinho()">← Voltar</span>
+<div class="btn-voltar" onclick="voltarTopo()">←</div>
+<div class="logo-area">
+  <img src="logo.png" class="logo-img">
+  <div class="nome">JL Grill Boards</div>
+</div>
+<header class="header">
+
+  <nav class="nav-esq">
+    <a onclick="trocarAba('home')">Início</a>
+    <a onclick="trocarAba('tabuas')">Tábuas</a>
+  </nav>
+
+  <div class="logo-area">
+    <img src="logo.png" class="logo-img">
+    <div class="nome">JL Grill Boards</div>
+  </div>
+
+  <div class="carrinho" onclick="abrirCarrinho()">
+    Carrinho (<span id="qtd">0</span>)
+  </div>
+
+</header>
